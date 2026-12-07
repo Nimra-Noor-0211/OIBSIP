@@ -7,8 +7,10 @@ This project is a simple voice assistant developed using Python. It listens to v
 - Greets the user.
 - Recognizes voice commands.
 - Tells the current time.
+- Tells the current date.
 - Opens Google.
 - Opens YouTube.
+- Searches Google for user-specified topics through voice commands.
 - Responds to unknown commands.
 - Exits when the user says "exit" or "stop".
 
@@ -17,6 +19,8 @@ This project is a simple voice assistant developed using Python. It listens to v
 - SpeechRecognition
 - PyAudio
 - pyttsx3
+- datetime
+- webbrowser
 
 ## Installation
 
@@ -44,10 +48,13 @@ python main.py
 
 | Voice Command | Action |
 |---|---|
-| Hello | Greets the user |
-| What is the time? | Announces current time |
+| Hello / Hi | Greets the user |
+| What is the time? | Announces the current time |
+| What is the date? | Announces today's date |
 | Open Google | Opens Google |
 | Open YouTube | Opens YouTube |
+| Search for Python | Searches Google for Python |
+| Search for web development | Searches Google for web development |
 | Exit / Stop | Closes the assistant |
 
 ## Internship
