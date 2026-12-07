@@ -61,4 +61,4 @@ python main.py
 Oasis Infobyte – Python Programming Internship
 
 ## Author
-BS Computer Science Student
+Nimra Noor
